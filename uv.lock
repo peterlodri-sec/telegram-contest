@@ -51,7 +51,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "python-telegram-bot", extras = ["job-queue"], specifier = ">=21.0" },
-    { name = "ultragraph-1bit", editable = "../ultra-graph" },
+    { name = "ultragraph-1bit", specifier = ">=0.17.0" },
 ]
 
 [[package]]
@@ -181,23 +181,12 @@ wheels = [
 
 [[package]]
 name = "ultragraph-1bit"
-version = "0.19.0"
-source = { editable = "../ultra-graph" }
+version = "0.17.0"
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
 ]
-
-[package.metadata]
-requires-dist = [
-    { name = "matplotlib", marker = "extra == 'viz'", specifier = ">=3.8" },
-    { name = "mcp", marker = "extra == 'mcp'", specifier = ">=1.2" },
-    { name = "numpy", specifier = ">=2.0" },
-    { name = "pymediawiki", marker = "extra == 'wiki'", specifier = ">=0.7" },
-]
-provides-extras = ["viz", "mcp", "wiki"]
-
-[package.metadata.requires-dev]
-dev = [
-    { name = "pytest", specifier = ">=8" },
-    { name = "ruff", specifier = ">=0.6" },
+sdist = { url = "https://files.pythonhosted.org/packages/0e/fe/04d8cf9e8e3fc0dca7929edeedf97115002cb76b318c9098f6794a27c31c/ultragraph_1bit-0.17.0.tar.gz", hash = "sha256:6243299e7c9ff1d78826c509d214bb3eac880ee055b3e57f9db342fae286eaad", size = 5946848, upload-time = "2026-07-12T20:21:36.686Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/9f/e3/ac34669ee29060a78e0104d0df466274949a1b767487571a87aed60eb37a/ultragraph_1bit-0.17.0-py3-none-any.whl", hash = "sha256:e245ad9649d7d023807b4e744a8d337b7c0c1e0efdea0604891cd62c4c18c2e5", size = 64247, upload-time = "2026-07-12T20:21:34.896Z" },
 ]

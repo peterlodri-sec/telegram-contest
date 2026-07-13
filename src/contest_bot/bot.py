@@ -19,6 +19,10 @@ from .admin import admin_handler
 
 
 def main() -> None:
+    if not BOT_TOKEN:
+        print("ERROR: CONTEST_BOT_TOKEN environment variable not set.", file=sys.stderr)
+        sys.exit(1)
+
     logging.basicConfig(
         format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
         level=getattr(logging, LOG_LEVEL.upper(), logging.INFO),

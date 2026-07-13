@@ -6,9 +6,6 @@ import pathlib
 
 # Bot token from environment
 BOT_TOKEN = os.environ.get("CONTEST_BOT_TOKEN")
-if not BOT_TOKEN:
-    print("ERROR: CONTEST_BOT_TOKEN environment variable not set.", file=sys.stderr)
-    sys.exit(1)
 
 # Admin user IDs (comma-separated integer IDs)
 ADMIN_IDS = [

@@ -5,7 +5,7 @@ description = "Telegram contest submission bot"
 requires-python = ">=3.13"
 dependencies = [
     "python-telegram-bot[job-queue]>=21.0",
-    "ultragraph-1bit",
+    "ultragraph-1bit>=0.17.0",
 ]
 
 [project.scripts]
@@ -13,9 +13,6 @@ contest-bot = "contest_bot.bot:main"
 
 [tool.uv]
 package = true
-
-[tool.uv.sources]
-ultragraph-1bit = { path = "../ultra-graph", editable = true }
 
 [tool.ruff]
 target-version = "py313"
